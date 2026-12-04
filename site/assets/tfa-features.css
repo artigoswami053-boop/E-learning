@@ -95,7 +95,7 @@
 /* ---------- Map in footer ---------- */
 .map-card{display:grid;grid-template-columns:1fr 1.4fr;gap:0;margin:20px 0 50px;border-radius:20px;overflow:hidden;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.18)}
 .map-info{padding:34px}
-.map-info h4{font-family:"Motel",sans-serif;font-weight:400;font-size:26px;color:var(--lime);margin-bottom:12px}
+.map-info h4{font-family:"Motel","MotelFree",sans-serif;font-weight:400;font-size:26px;color:var(--lime);margin-bottom:12px}
 .map-info p{display:flex;gap:10px;align-items:flex-start;font-size:17px;line-height:1.45}
 .map-info p svg{width:22px;height:22px;flex:none;color:var(--lime);margin-top:2px}
 .map-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}

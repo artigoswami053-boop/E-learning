@@ -79,7 +79,7 @@
 .cmp-table{width:100%;table-layout:fixed;border-collapse:collapse;min-width:calc(170px + var(--n) * 220px)}
 .cmp-table th,.cmp-table td{padding:14px 16px;text-align:left;vertical-align:top;border-bottom:1px solid #eee6f2;font-size:15px;line-height:1.4}
 .cmp-table tbody th{width:150px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--red-2);background:#faf6fc}
-.cmp-table thead th{font-family:"Motel",sans-serif;font-weight:400;font-size:22px;line-height:1.1;text-transform:uppercase}
+.cmp-table thead th{font-family:"Motel","MotelFree",sans-serif;font-weight:400;font-size:22px;line-height:1.1;text-transform:uppercase}
 .cmp-table thead td{width:150px}
 .cmp-table thead img{display:block;width:100%;height:110px;object-fit:cover;border-radius:10px;margin-bottom:10px}
 .cmp-table td svg{width:16px;height:16px;color:#127a3f;vertical-align:-3px}
@@ -612,7 +612,7 @@ html.dark .offer-card{box-shadow:0 0 0 3px var(--line),0 40px 80px rgba(0,0,0,.6
   .mbar .mb-ic::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #fff;animation:mbPing 2s ease-out infinite}
   .mbar .mb-ic svg{width:22px;height:22px}
   .mbar .mb-t{display:flex;flex-direction:column;line-height:1.1}
-  .mbar .mb-t b{font-family:"Motel",sans-serif;font-weight:400;font-size:17px;letter-spacing:.02em}
+  .mbar .mb-t b{font-family:"Motel","MotelFree",sans-serif;font-weight:400;font-size:17px;letter-spacing:.02em}
   .mbar .mb-t small{font-size:12px;font-weight:600;opacity:.9}
   .mbar .mb-go{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.18)}
   .mbar .mb-go svg{width:16px;height:16px}

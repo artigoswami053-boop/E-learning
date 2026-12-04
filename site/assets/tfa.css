@@ -4,6 +4,9 @@
    ========================================================= */
 
 @font-face{font-family:"Motel";src:url("fonts/highway-motel.woff2") format("woff2");font-display:swap}
+/* free stand-in when the paid Motel file is not there (public hosting): chunky caps + signage script for lowercase, like Motel */
+@font-face{font-family:"MotelFree";src:url("fonts/lilita-one.woff2") format("woff2");font-display:swap;unicode-range:U+0000-0060,U+007B-024F,U+2000-206F,U+20B9}
+@font-face{font-family:"MotelFree";src:url("fonts/yellowtail.woff2") format("woff2");font-display:swap;unicode-range:U+0061-007A}
 @font-face{font-family:"Geist";src:url("fonts/geist-400.woff2") format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Geist";src:url("fonts/geist-500.woff2") format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Geist";src:url("fonts/geist-600.woff2") format("woff2");font-weight:600;font-display:swap}
@@ -26,13 +29,13 @@ ul{list-style:none}
 .wrap{width:min(var(--wrap),calc(100% - 48px));margin-inline:auto}
 
 /* ---------- Type ---------- */
-.display{font-family:"Motel",sans-serif;font-weight:400;line-height:1;letter-spacing:0;text-transform:none}
-.display .s{font-family:"Motel",sans-serif} /* lowercase letters in Motel render as script */
+.display{font-family:"Motel","MotelFree",sans-serif;font-weight:400;line-height:1;letter-spacing:0;text-transform:none}
+.display .s{font-family:"Motel","MotelFree",sans-serif} /* lowercase letters in Motel render as script */
 .h-hero{font-size:clamp(44px,6.4vw,80px);text-align:center}
 .h-xl{font-size:clamp(38px,5.4vw,72px)}
 .h-lg{font-size:clamp(32px,4vw,56px)}
 .h-md{font-size:clamp(28px,3vw,44px);line-height:1.2}
-.script{font-family:"Motel",sans-serif;text-transform:lowercase}
+.script{font-family:"Motel","MotelFree",sans-serif;text-transform:lowercase}
 .center{text-align:center}
 
 /* Words that flip up (hero) */
@@ -41,11 +44,11 @@ ul{list-style:none}
 
 /* ---------- Stickers ---------- */
 /* Black tilted label with lime text: "NOT CASH", "KRACK" style */
-.tag-black{display:inline-block;background:var(--ink);color:var(--lime);font-family:"Motel",sans-serif;
+.tag-black{display:inline-block;background:var(--ink);color:var(--lime);font-family:"Motel","MotelFree",sans-serif;
   padding:.12em .34em .18em;border-radius:.16em;transform:rotate(-3deg);
   box-shadow:0 0 0 .07em var(--white),0 .12em .3em rgba(0,0,0,.25);vertical-align:middle;line-height:1}
 /* Red wavy label: "CORE FEATURES" */
-.tag-wavy{--r:5px;display:inline-block;background:var(--red-2);color:var(--white);font-family:"Motel",sans-serif;font-size:18px;
+.tag-wavy{--r:5px;display:inline-block;background:var(--red-2);color:var(--white);font-family:"Motel","MotelFree",sans-serif;font-size:18px;
   padding:12px 16px;transform:rotate(-2deg);line-height:1;
   -webkit-mask:linear-gradient(#000 0 0) 0 var(--r)/100% calc(100% - 2*var(--r)) no-repeat,
     radial-gradient(circle var(--r),#000 97%,#0000) 0 0/calc(2*var(--r)) calc(2*var(--r)) repeat-x,
@@ -76,7 +79,7 @@ ul{list-style:none}
 /* ---------- Buttons ---------- */
 .btn{--bg:var(--lime);position:relative;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 10px 0 16px;
   background:var(--bg);color:var(--ink);border:2px solid var(--ink);border-radius:8px;
-  box-shadow:0 0 0 4px var(--white),0 6px 14px rgba(0,0,0,.14);font-family:"Motel",sans-serif;font-size:18px;line-height:1;
+  box-shadow:0 0 0 4px var(--white),0 6px 14px rgba(0,0,0,.14);font-family:"Motel","MotelFree",sans-serif;font-size:18px;line-height:1;
   transition:transform .35s var(--ease-spring),box-shadow .3s}
 .btn .roll{position:relative;display:block;height:1em;overflow:hidden}
 .btn .roll span{display:block;transition:transform .45s var(--ease-out)}
@@ -237,11 +240,11 @@ ul{list-style:none}
 .quote::before{content:"";position:absolute;inset:0;background:var(--bg);z-index:-1;-webkit-mask:var(--flower-big) center/100% 100%;mask:var(--flower-big) center/100% 100%}
 .quote{isolation:isolate}
 .quote:hover{transform:rotate(0deg) scale(1.05);z-index:3}
-.quote .qm{font-family:"Motel",sans-serif;font-size:34px;line-height:.6;margin-bottom:8px}
+.quote .qm{font-family:"Motel","MotelFree",sans-serif;font-size:34px;line-height:.6;margin-bottom:8px}
 .quote p{font-size:16px;line-height:1.3}
 .quote .who{display:flex;align-items:center;gap:10px;margin-top:16px}
 .quote .who img{width:32px;height:32px;border-radius:50%;border:2px solid #fff}
-.quote .who b{font-family:"Motel",sans-serif;font-weight:400;font-size:17px;display:block}
+.quote .who b{font-family:"Motel","MotelFree",sans-serif;font-weight:400;font-size:17px;display:block}
 .quote .who small{font-size:13px;opacity:.85}
 .testi .cta{margin-top:40px}
 
@@ -263,7 +266,7 @@ ul{list-style:none}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
 .stat{position:relative;overflow:hidden;height:220px;border-radius:8px;padding:22px 24px;color:var(--white);background:var(--bg)}
 .stat::after{content:"";position:absolute;width:60px;height:60px;right:-22px;bottom:-22px;background:var(--white);-webkit-mask:var(--flower) center/100% 100%;mask:var(--flower) center/100% 100%}
-.stat b{display:block;font-family:"Motel",sans-serif;font-weight:400;font-size:clamp(32px,3.1vw,46px);white-space:nowrap;line-height:1;margin-bottom:12px}
+.stat b{display:block;font-family:"Motel","MotelFree",sans-serif;font-weight:400;font-size:clamp(32px,3.1vw,46px);white-space:nowrap;line-height:1;margin-bottom:12px}
 .stat span{font-size:19px;line-height:1.25}
 .people{margin-top:34px}
 .people li{display:grid;grid-template-columns:220px 1fr auto;gap:10px;align-items:center;padding:18px 0;border-bottom:1px solid var(--maroon);font-size:17px;cursor:pointer;transition:padding .3s var(--ease-out),color .3s}
@@ -284,7 +287,7 @@ ul{list-style:none}
 .board .logo-mark{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);opacity:.9;width:150px}
 .drag{position:absolute;left:var(--x);top:var(--y);transform:rotate(var(--r));cursor:grab;user-select:none;-webkit-user-select:none;touch-action:none;transition:transform .3s var(--ease-spring)}
 .drag.grab{cursor:grabbing;transform:rotate(0) scale(1.12);z-index:20;transition:none}
-.drag.label{font-family:"Motel",sans-serif;font-size:19px;line-height:1.05;padding:10px 14px;border-radius:8px;border:2px solid var(--ink);color:var(--ink);background:var(--lime);
+.drag.label{font-family:"Motel","MotelFree",sans-serif;font-size:19px;line-height:1.05;padding:10px 14px;border-radius:8px;border:2px solid var(--ink);color:var(--ink);background:var(--lime);
   box-shadow:0 0 0 4px #fff,0 8px 14px rgba(0,0,0,.25);max-width:220px;text-align:center}
 .drag.label.red{background:var(--red-2);color:#fff}
 .drag.label.black{background:var(--ink);color:var(--lime)}
@@ -305,7 +308,7 @@ ul{list-style:none}
 footer{background:var(--maroon);color:var(--cream);padding:30px 0 40px;font-size:16px}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr auto;gap:40px;align-items:start}
 .foot-grid img{height:56px;width:auto;margin-bottom:16px}
-.foot-grid h4{font-family:"Motel",sans-serif;font-weight:400;font-size:20px;margin-bottom:14px;color:var(--lime)}
+.foot-grid h4{font-family:"Motel","MotelFree",sans-serif;font-weight:400;font-size:20px;margin-bottom:14px;color:var(--lime)}
 .foot-grid li{margin-bottom:8px}
 .foot-grid a:hover{color:var(--lime)}
 .social{display:flex;gap:10px}
