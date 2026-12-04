@@ -479,3 +479,42 @@
   let hiSeen = false; try { hiSeen = !!sessionStorage.getItem('tfa_chat_hi'); } catch (_) {}
   if (!hiSeen) setTimeout(() => { if (!chat.classList.contains('open')) chat.classList.add('hi'); setTimeout(() => chat.classList.remove('hi'), 7000); }, 6000);
 })();
+
+/* ---------- Phone: swipe carousels with dots (courses, about cards, parents points) ---------- */
+(() => {
+  const mq = matchMedia('(max-width:900px)');
+  document.querySelectorAll('.stack, .duo, .p-points').forEach(car => {
+    car.classList.add('m-car');
+    const dots = document.createElement('div');
+    dots.className = 'car-dots';
+    dots.setAttribute('aria-hidden', 'true');
+    car.after(dots);
+    const items = () => [...car.children];
+    const pos = el => car.scrollLeft + el.getBoundingClientRect().left - car.getBoundingClientRect().left - 24;
+    const visible = () => items().filter(el => !el.hidden);
+    const build = () => {
+      dots.innerHTML = '';
+      items().forEach((el, i) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.tabIndex = -1; b.hidden = el.hidden;
+        b.addEventListener('click', () => car.scrollTo({ left: pos(el), behavior: 'smooth' }));
+        dots.appendChild(b);
+      });
+      dots.hidden = visible().length < 2;
+      car.scrollLeft = 0; sync();
+    };
+    const sync = () => {
+      if (!mq.matches) return;
+      const x = car.scrollLeft, vis = visible();
+      let best = vis[0], d = Infinity;
+      vis.forEach(el => { const dd = Math.abs(pos(el) - x); if (dd < d) { d = dd; best = el; } });
+      if (x + car.clientWidth >= car.scrollWidth - 4) best = vis[vis.length - 1];
+      [...dots.children].forEach((b, i) => b.classList.toggle('on', items()[i] === best));
+    };
+    let raf = 0;
+    car.addEventListener('scroll', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(sync); }, { passive: true });
+    items().forEach(el => new MutationObserver(build).observe(el, { attributes: true, attributeFilter: ['hidden'] }));
+    mq.addEventListener('change', build);
+    build();
+  });
+})();

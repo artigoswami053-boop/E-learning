@@ -17,6 +17,7 @@ Last updated: 4 Dec 2026
 | 7 | Pencil cursor; hand cursor on buttons | Desktop |
 | 8 | Draggable stickers board | Top Categories |
 | 9 | Phone layout for every section | Phone |
+| 9b | Compact phone view: less space between sections (page about 33% shorter); courses, About cards and Parents points are swipe carousels with dots | Phone |
 
 ### Getting enrolments
 | # | Feature | Where |

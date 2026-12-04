@@ -514,3 +514,89 @@ html.dark .offer-card{box-shadow:0 0 0 3px var(--line),0 40px 80px rgba(0,0,0,.6
   .offer-perks li{font-size:13px;padding:6px 10px}
 }
 @media (prefers-reduced-motion:reduce){ .offer-burst,.offer-tag,.offer .offer-top img{animation:none} }
+
+/* =========================================================
+   Phone: less space between sections + swipe carousels
+   ========================================================= */
+.car-dots{display:none}
+@media (max-width:900px){
+  /* tighter sections */
+  .hero{padding-top:96px}
+  .features{padding:56px 0 60px}
+  .features-head{margin-bottom:26px}
+  .course-tools{margin:0 0 18px}
+  .intro{padding:56px 0 52px}
+  .partner{padding:48px 0}
+  .testi{padding:64px 0 72px}
+  .meet{padding:60px 0 56px}
+  .meet-head{margin-bottom:24px}
+  .board-sec{padding-top:56px}
+  .parents{padding:56px 0}
+  .roadmap{padding:56px 0}
+  .demo{padding:56px 0}
+  .faq{padding:56px 0}
+  .final{padding-top:72px}
+  .final-body{padding-bottom:64px}
+  .final-body .btn{margin-top:26px}
+  .more{margin-top:22px}
+  .quiz-band{margin-top:26px;padding:20px 18px;gap:12px}
+  .quiz-band .quiz-mascot{width:70px;height:auto}
+  .big-panel{height:240px}
+  .duo{margin-top:24px}
+
+  /* generic swipe carousel */
+  .m-car{display:flex!important;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;
+    margin-inline:-24px;padding:6px 24px 10px;scroll-padding-inline:24px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .m-car::-webkit-scrollbar{display:none}
+  .m-car>*{flex:0 0 86%;scroll-snap-align:start;min-width:0}
+  .m-car>[hidden]{display:none}
+  .car-dots{display:flex;justify-content:center;gap:7px;margin:12px 0 4px}
+  .car-dots button{width:8px;height:8px;padding:0;border:0;border-radius:99px;background:currentColor;opacity:.25;transition:width .3s,opacity .3s;cursor:pointer}
+  .car-dots button.on{width:24px;opacity:.9}
+  .car-dots button[hidden]{display:none}
+  .car-hint{display:block;text-align:center;font-size:13px;font-weight:600;opacity:.6;margin-top:2px}
+
+  /* course cards: one per swipe, photo on top, short text */
+  .stack.m-car>.stack-card{margin:0;height:auto;position:relative;top:auto;flex-basis:84%}
+  .stack-card .stack-tab{width:auto;margin-left:0;max-width:100%;height:46px;font-size:14px;padding:0 20px 0 16px}
+  .stack-body{display:flex;flex-direction:column;gap:14px;padding:14px 14px 18px;border-radius:0 18px 18px 18px;height:100%}
+  .stack-media{order:-1;height:170px!important;flex:none}
+  .stack-media .frame{border-width:4px;border-radius:12px}
+  .stack-media img.stack-st,.stack-card:nth-child(even) .stack-media img.stack-st{width:64px;top:-14px;right:-4px;left:auto;bottom:auto}
+  .stack-copy h3{font-size:24px;margin-bottom:10px}
+  .stack-copy .meta{margin-bottom:10px}
+  .stack-copy .meta li{height:28px;font-size:13px}
+  .stack-copy p{font-size:14.5px;margin-bottom:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .stack-copy .card-actions{margin-top:auto}
+  .js-anim .stack-copy>*{opacity:1;translate:none}
+  .js-anim .stack-media .frame{clip-path:none}
+  .js-anim .stack-media .frame img{scale:1}
+  .js-anim .stack-media img.stack-st{opacity:1;scale:1}
+
+  /* about cards */
+  .duo.m-car>.bite-card{padding:24px 20px}
+  .duo.m-car .bite-card p{font-size:15px}
+
+  /* parents */
+  .parents-grid>*,.features .wrap>*,.intro .wrap>*{min-width:0}
+  .parents-media{max-width:340px;padding-bottom:56px}
+  .p-quote{padding:14px 16px}
+  .p-quote p{font-size:14px}
+  .p-points.m-car{margin-bottom:6px}
+  .p-points.m-car>li{flex-basis:78%}
+  .p-actions{margin-top:16px}
+
+  /* faculty */
+  .meet-photo{max-width:300px;margin-top:10px}
+  .stats{gap:8px}
+  .stat{height:118px;padding:14px 16px}
+  .stat b{font-size:32px}
+
+  /* footer: links side by side */
+  .map-card{margin:10px 0 30px}
+  .map-card iframe{min-height:190px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:22px 18px}
+  .foot-grid>div:first-child{grid-column:1/-1}
+  .foot-grid>div:last-child:not(:nth-child(2)){grid-column:1/-1}
+  .foot-grid li{margin-bottom:5px;font-size:15px}
+}
