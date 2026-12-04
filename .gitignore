@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+.vscode/
+
+# reference clone of another website: not part of this project
+Krackerz-Sales-course-for-designers-clone/
+
+# paid font (Highway Motel): needs a web licence, do not publish it
+site/assets/fonts/highway-motel.woff2

@@ -1,0 +1,1428 @@
+{
+ "origin": "https://thefortuneacademy.in",
+ "url": "https://thefortuneacademy.in/",
+ "captured": "2026-12-04T12:45:05.210Z",
+ "entry": "/",
+ "files": {
+  "/": {
+   "f": "index.html",
+   "t": "text/html; charset=utf-8"
+  },
+  "/__snapshot": {
+   "f": "__snapshot.html",
+   "t": "text/html; charset=utf-8"
+  },
+  "/wp-content/plugins/reviews-feed/assets/images/sprite.png": {
+   "f": "wp-content/plugins/reviews-feed/assets/images/sprite.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/reviews-feed/assets/images/close.png": {
+   "f": "wp-content/plugins/reviews-feed/assets/images/close.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/instagram-feed/img/sbi-sprite.png": {
+   "f": "wp-content/plugins/instagram-feed/img/sbi-sprite.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/feeds-for-youtube/public/build/images/close.0cfd6489.png": {
+   "f": "wp-content/plugins/feeds-for-youtube/public/build/images/close.0cfd6489.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/feeds-for-youtube/public/build/images/sby-sprite.50dde50c.png": {
+   "f": "wp-content/plugins/feeds-for-youtube/public/build/images/sby-sprite.50dde50c.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/wp-events-manager/inc/libraries//owl-carousel/css/grabbing.png": {
+   "f": "wp-content/plugins/wp-events-manager/inc/libraries/owl-carousel/css/grabbing.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/custom-facebook-feed/assets/img/cff-avatar.png": {
+   "f": "wp-content/plugins/custom-facebook-feed/assets/img/cff-avatar.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont.woff2?v=4.7.0": {
+   "f": "wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont__q5188f160.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont.woff?v=4.7.0": {
+   "f": "wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont__q5188f160.woff",
+   "t": "font/woff"
+  },
+  "/wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont.ttf?v=4.7.0": {
+   "f": "wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont__q5188f160.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/plugins/if-menu/assets/icon-visibility.svg": {
+   "f": "wp-content/plugins/if-menu/assets/icon-visibility.svg",
+   "t": "image/svg+xml"
+  },
+  "/wp-content/themes/edublink/assets/fonts/remixicon.woff2?t=1590207869815": {
+   "f": "wp-content/themes/edublink/assets/fonts/remixicon__qffaf0760.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/themes/edublink/assets/fonts/remixicon.woff?t=1590207869815": {
+   "f": "wp-content/themes/edublink/assets/fonts/remixicon__qffaf0760.woff",
+   "t": "font/woff"
+  },
+  "/wp-content/themes/edublink/assets/fonts/remixicon.ttf?t=1590207869815": {
+   "f": "wp-content/themes/edublink/assets/fonts/remixicon__qffaf0760.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/themes/edublink/assets/fonts/icomoon.ttf?wkki4d": {
+   "f": "wp-content/themes/edublink/assets/fonts/icomoon__qf2549a40.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/themes/edublink/assets/fonts/icomoon.woff?wkki4d": {
+   "f": "wp-content/themes/edublink/assets/fonts/icomoon__qf2549a40.woff",
+   "t": "font/woff"
+  },
+  "/wp-content/themes/edublink/assets/images/shapes/header-4-shape-1.png": {
+   "f": "wp-content/themes/edublink/assets/images/shapes/header-4-shape-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/themes/edublink/assets/images/shapes/header-4-shape-2.png": {
+   "f": "wp-content/themes/edublink/assets/images/shapes/header-4-shape-2.png",
+   "t": "image/png"
+  },
+  "/wp-content/themes/edublink/assets/images/course-kindergarten-mask.png": {
+   "f": "wp-content/themes/edublink/assets/images/course-kindergarten-mask.png",
+   "t": "image/png"
+  },
+  "/wp-content/themes/edublink/assets/images/event-kindergarten-mask.png": {
+   "f": "wp-content/themes/edublink/assets/images/event-kindergarten-mask.png",
+   "t": "image/png"
+  },
+  "/wp-content/themes/edublink/assets/images/blog-kindergarten-mask.png": {
+   "f": "wp-content/themes/edublink/assets/images/blog-kindergarten-mask.png",
+   "t": "image/png"
+  },
+  "/wp-content/themes/edublink/assets/images/icons/arrow-down.png": {
+   "f": "wp-content/themes/edublink/assets/images/icons/arrow-down.png",
+   "t": "image/png"
+  },
+  "/wp-content/themes/edublink/assets/images/shapes/header-4-shape-1-dark.png": {
+   "f": "wp-content/themes/edublink/assets/images/shapes/header-4-shape-1-dark.png",
+   "t": "image/png"
+  },
+  "/wp-content/themes/edublink/assets/images/shapes/header-4-shape-2-dark.png": {
+   "f": "wp-content/themes/edublink/assets/images/shapes/header-4-shape-2-dark.png",
+   "t": "image/png"
+  },
+  "/wp-content/themes/edublink/assets/images/blog-kindergarten-mask-dark.png": {
+   "f": "wp-content/themes/edublink/assets/images/blog-kindergarten-mask-dark.png",
+   "t": "image/png"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z11lFd2JQEl8qw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z11lFd2JQEl8qw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1JlFd2JQEl8qw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1JlFd2JQEl8qw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1xlFd2JQEk.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1xlFd2JQEk.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJbecnFHGPezSQ.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJbecnFHGPezSQ.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnecnFHGPezSQ.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnecnFHGPezSQ.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecnFHGPc.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecnFHGPc.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z11lFd2JQEl8qw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z11lFd2JQEl8qw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlFd2JQEl8qw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlFd2JQEl8qw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFd2JQEk.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFd2JQEk.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z11lFd2JQEl8qw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z11lFd2JQEl8qw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlFd2JQEl8qw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlFd2JQEl8qw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z11lFd2JQEl8qw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z11lFd2JQEl8qw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlFd2JQEl8qw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlFd2JQEl8qw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFd2JQEk.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFd2JQEk.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z11lFd2JQEl8qw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z11lFd2JQEl8qw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1JlFd2JQEl8qw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1JlFd2JQEl8qw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1xlFd2JQEk.woff2": {
+   "f": "_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1xlFd2JQEk.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/spartan/v22/l7gfbjR61M69yt8Z2QytlAXJExtwBw.woff2": {
+   "f": "_external/fonts.gstatic.com/s/spartan/v22/l7gfbjR61M69yt8Z2QytlAXJExtwBw.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/fonts.gstatic.com/s/spartan/v22/l7gfbjR61M69yt8Z2QKtlAXJExs.woff2": {
+   "f": "_external/fonts.gstatic.com/s/spartan/v22/l7gfbjR61M69yt8Z2QKtlAXJExs.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/plugins/chaty/images/whatsapp.png": {
+   "f": "wp-content/plugins/chaty/images/whatsapp.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/chaty/images/whatsapp-welcome-popup.png": {
+   "f": "wp-content/plugins/chaty/images/whatsapp-welcome-popup.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/chaty/images/header-top.png": {
+   "f": "wp-content/plugins/chaty/images/header-top.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/chaty/images/header-bottom.png": {
+   "f": "wp-content/plugins/chaty/images/header-bottom.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2024/07/BG-1-1.webp": {
+   "f": "wp-content/uploads/2024/07/BG-1-1.webp",
+   "t": "image/webp"
+  },
+  "/wp-content/uploads/2024/07/cta-bg-home-main.png": {
+   "f": "wp-content/uploads/2024/07/cta-bg-home-main.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/video-conferencing-with-zoom-api/assets/images/ajax-loader.gif": {
+   "f": "wp-content/plugins/video-conferencing-with-zoom-api/assets/images/ajax-loader.gif",
+   "t": "image/gif"
+  },
+  "/wp-content/plugins/ultimate-member/assets/img/loading.gif": {
+   "f": "wp-content/plugins/ultimate-member/assets/img/loading.gif",
+   "t": "image/gif"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_444444_256x240.png": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_444444_256x240.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_555555_256x240.png": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_555555_256x240.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_ffffff_256x240.png": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_ffffff_256x240.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_777620_256x240.png": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_777620_256x240.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_cc0000_256x240.png": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_cc0000_256x240.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_777777_256x240.png": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/jquery-ui/images/ui-icons_777777_256x240.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/raty/font/raty.woff": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/raty/font/raty.woff",
+   "t": "font/woff"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/ionicons.woff?v=2.0.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/ionicons__q69059cd7.woff",
+   "t": "font/woff"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/ionicons.ttf?v=2.0.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/ionicons__q69059cd7.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/fontawesome-webfont.woff?v=4.2.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/fontawesome-webfont__q83758edb.woff",
+   "t": "font/woff"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/fontawesome-webfont.ttf?v=4.2.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/fontawesome-webfont__q83758edb.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-brands-400.woff2": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-brands-400.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-brands-400.ttf": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-brands-400.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-regular-400.woff2": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-regular-400.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-regular-400.ttf": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-regular-400.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-solid-900.woff2": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-solid-900.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-solid-900.ttf": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/fontawesome/webfonts/fa-solid-900.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/plugins/ultimate-member/assets/img/loading-dots.gif": {
+   "f": "wp-content/plugins/ultimate-member/assets/img/loading-dots.gif",
+   "t": "image/gif"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.woff",
+   "t": "font/woff"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.ttf": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.woff",
+   "t": "font/woff"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.ttf": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.woff",
+   "t": "font/woff"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/plugins/learnpress/assets/src/css/vendor/fonts/lp-icon/lp-icon.woff2?v=163": {
+   "f": "wp-content/plugins/learnpress/assets/src/css/vendor/fonts/lp-icon/lp-icon__q76c6bd15.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-brands-400.woff2": {
+   "f": "_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-brands-400.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-brands-400.ttf": {
+   "f": "_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-brands-400.ttf",
+   "t": "font/ttf"
+  },
+  "/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-regular-400.woff2": {
+   "f": "_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-regular-400.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-regular-400.ttf": {
+   "f": "_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-regular-400.ttf",
+   "t": "font/ttf"
+  },
+  "/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-solid-900.woff2": {
+   "f": "_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-solid-900.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-solid-900.ttf": {
+   "f": "_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-solid-900.ttf",
+   "t": "font/ttf"
+  },
+  "/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-v4compatibility.woff2": {
+   "f": "_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-v4compatibility.woff2",
+   "t": "font/woff2"
+  },
+  "/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-v4compatibility.ttf": {
+   "f": "_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-v4compatibility.ttf",
+   "t": "font/ttf"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkc3kawzu.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkankawzu.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcnkawzu.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbxkawzu.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkenkawzu.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkahkawzu.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkcxkawzu.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkchkawzu.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo5cnqeu92fr1mu53zec9_vu3r1gihoszmkbnka.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3gubgee.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3iubgee.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3cubgee.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3-ubgee.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamawcubgee.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluamaxkubgee.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3oubgee.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3kubgee.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/roboto-kfo7cnqeu92fr1me7ksn66agldtyluama3yuba.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufa5qw54a.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufj5qw54a.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufb5qw54a.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufo5qw54a.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufc5qw54a.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufd5qw54a.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2": {
+   "f": "wp-content/uploads/elementor/google-fonts/fonts/robotoslab-bngmuxzytxpivibgjjsb6ufn5qu.woff2",
+   "t": "font/woff2"
+  },
+  "/wp-content/uploads/2023/06/BG-3-1-1.webp": {
+   "f": "wp-content/uploads/2023/06/BG-3-1-1.webp",
+   "t": "image/webp"
+  },
+  "/wp-content/plugins/edublink-core/assets/images/feature-2-mask-bg-2.png": {
+   "f": "wp-content/plugins/edublink-core/assets/images/feature-2-mask-bg-2.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/edublink-core/assets/images/feature-2-mask-bg-1.png": {
+   "f": "wp-content/plugins/edublink-core/assets/images/feature-2-mask-bg-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/plugins/edublink-core/assets/images/testimonial-1-shape-1.png": {
+   "f": "wp-content/plugins/edublink-core/assets/images/testimonial-1-shape-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/cropped-TFA-logo-e1746875221316.png": {
+   "f": "wp-content/uploads/2025/05/cropped-TFA-logo-e1746875221316.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/11/TFA-logo.png": {
+   "f": "wp-content/uploads/2023/11/TFA-logo.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/05/h-1-shape-01-1-1.png": {
+   "f": "wp-content/uploads/2023/05/h-1-shape-01-1-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/05/shape-13-3-1.png": {
+   "f": "wp-content/uploads/2023/05/shape-13-3-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/05/shape-16-2-1.png": {
+   "f": "wp-content/uploads/2023/05/shape-16-2-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/05/shape-15-2-1.png": {
+   "f": "wp-content/uploads/2023/05/shape-15-2-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/06/faq-7-1-1-e1748425068692.webp": {
+   "f": "wp-content/uploads/2023/06/faq-7-1-1-e1748425068692.webp",
+   "t": "image/webp"
+  },
+  "/wp-content/uploads/2024/07/shape-51-1.png": {
+   "f": "wp-content/uploads/2024/07/shape-51-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/07/shape-37-1-1.png": {
+   "f": "wp-content/uploads/2023/07/shape-37-1-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/06/shape-02-2-1.png": {
+   "f": "wp-content/uploads/2023/06/shape-02-2-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/06/Fortune-1.jpg": {
+   "f": "wp-content/uploads/2025/06/Fortune-1.jpg",
+   "t": "image/jpeg"
+  },
+  "/wp-content/uploads/2023/05/about-01-1-1.webp": {
+   "f": "wp-content/uploads/2023/05/about-01-1-1.webp",
+   "t": "image/webp"
+  },
+  "/wp-content/uploads/2025/05/spoken-english-590x430.png": {
+   "f": "wp-content/uploads/2025/05/spoken-english-590x430.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/quantam-IT-590x430.png": {
+   "f": "wp-content/uploads/2025/05/quantam-IT-590x430.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/corporate-training-590x430.png": {
+   "f": "wp-content/uploads/2025/05/corporate-training-590x430.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/ev-insights-590x430.png": {
+   "f": "wp-content/uploads/2025/05/ev-insights-590x430.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/personality-development-590x430.png": {
+   "f": "wp-content/uploads/2025/05/personality-development-590x430.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/I-sense-school-590x430.png": {
+   "f": "wp-content/uploads/2025/05/I-sense-school-590x430.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/elementor/thumbs/shape-24-1-rm14ha7gfhx1wbkzk4np4lzb7cxvbuhxtdqnq7ulzk.png": {
+   "f": "wp-content/uploads/elementor/thumbs/shape-24-1-rm14ha7gfhx1wbkzk4np4lzb7cxvbuhxtdqnq7ulzk.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/05/shape-04-4-1.png": {
+   "f": "wp-content/uploads/2023/05/shape-04-4-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/05/shape-05-2-1.png": {
+   "f": "wp-content/uploads/2023/05/shape-05-2-1.png",
+   "t": "image/png"
+  },
+  "/_external/lh3.googleusercontent.com/a-/ALV-UjWZOP6qeLFzR3nN8NrhCtjDBF_cPPs7kcN56uXtKEVXMYl9BgUW=s56-c-rp-mo-ba3-br100": {
+   "f": "_external/lh3.googleusercontent.com/a-/ALV-UjWZOP6qeLFzR3nN8NrhCtjDBF_cPPs7kcN56uXtKEVXMYl9BgUW=s56-c-rp-mo-ba3-br100.png",
+   "t": "image/png"
+  },
+  "/_external/lh3.googleusercontent.com/a-/ALV-UjV3RP9V0srVI_KBJ7pD95qKK1STcRMJ9mVutGGw5GFqyx02da-Q=s56-c-rp-mo-br100": {
+   "f": "_external/lh3.googleusercontent.com/a-/ALV-UjV3RP9V0srVI_KBJ7pD95qKK1STcRMJ9mVutGGw5GFqyx02da-Q=s56-c-rp-mo-br100.png",
+   "t": "image/png"
+  },
+  "/_external/lh3.googleusercontent.com/a/ACg8ocIkpHSLlNDlIdZyT3S0YmY2kX8t-0KEM-5sayPtuctQzVKozw=s56-c-rp-mo-br100": {
+   "f": "_external/lh3.googleusercontent.com/a/ACg8ocIkpHSLlNDlIdZyT3S0YmY2kX8t-0KEM-5sayPtuctQzVKozw=s56-c-rp-mo-br100.png",
+   "t": "image/png"
+  },
+  "/_external/lh3.googleusercontent.com/a-/ALV-UjWWo66nvDrDINPTLK2VqMHXXBKAPIckJHqKQHsL4FyJVueNcRJy=s56-c-rp-mo-br100": {
+   "f": "_external/lh3.googleusercontent.com/a-/ALV-UjWWo66nvDrDINPTLK2VqMHXXBKAPIckJHqKQHsL4FyJVueNcRJy=s56-c-rp-mo-br100.png",
+   "t": "image/png"
+  },
+  "/_external/lh3.googleusercontent.com/a-/ALV-UjX0fVTmvWUbFyxD5YGYiID4ATlbWpo1TfWiMrrwN-n6qky02GQY=s56-c-rp-mo-br100": {
+   "f": "_external/lh3.googleusercontent.com/a-/ALV-UjX0fVTmvWUbFyxD5YGYiID4ATlbWpo1TfWiMrrwN-n6qky02GQY=s56-c-rp-mo-br100.png",
+   "t": "image/png"
+  },
+  "/_external/lh3.googleusercontent.com/a-/ALV-UjV2cCNtFBRFl0LdvFKK1H6HKPypfY2ShwH8lwnkUb8RIAq39PWU=s56-c-rp-mo-br100": {
+   "f": "_external/lh3.googleusercontent.com/a-/ALV-UjV2cCNtFBRFl0LdvFKK1H6HKPypfY2ShwH8lwnkUb8RIAq39PWU=s56-c-rp-mo-br100.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/06/shape-42-1-1.png": {
+   "f": "wp-content/uploads/2023/06/shape-42-1-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/06/shape-43-1-1.png": {
+   "f": "wp-content/uploads/2023/06/shape-43-1-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/06/shape-38-2-1.png": {
+   "f": "wp-content/uploads/2023/06/shape-38-2-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/06/shape-40-3-1.png": {
+   "f": "wp-content/uploads/2023/06/shape-40-3-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/06/cta-girl-bg-1-1.webp": {
+   "f": "wp-content/uploads/2023/06/cta-girl-bg-1-1.webp",
+   "t": "image/webp"
+  },
+  "/wp-content/uploads/2023/06/shape-39-4-1.png": {
+   "f": "wp-content/uploads/2023/06/shape-39-4-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/05/shape-10-3-1.png": {
+   "f": "wp-content/uploads/2023/05/shape-10-3-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/05/shape-02-1-1.png": {
+   "f": "wp-content/uploads/2023/05/shape-02-1-1.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/imgpsh_fullsize_anim-3.png": {
+   "f": "wp-content/uploads/2025/05/imgpsh_fullsize_anim-3.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/imgpsh_fullsize_anim-4.png": {
+   "f": "wp-content/uploads/2025/05/imgpsh_fullsize_anim-4.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/elementor/thumbs/3-e1748495111953-rm14hb5ambyc7xjmen2bp3qrsqt8jjlo5ie57ht7tc.png": {
+   "f": "wp-content/uploads/elementor/thumbs/3-e1748495111953-rm14hb5ambyc7xjmen2bp3qrsqt8jjlo5ie57ht7tc.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/elementor/thumbs/2-1-rm14hb5ambyc7xjmen2bp3qrsqt8jjlo5ie57ht7tc.png": {
+   "f": "wp-content/uploads/elementor/thumbs/2-1-rm14hb5ambyc7xjmen2bp3qrsqt8jjlo5ie57ht7tc.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/elementor/thumbs/1-rm14hb5ambyc7xjmen2bp3qrsqt8jjlo5ie57ht7tc.png": {
+   "f": "wp-content/uploads/elementor/thumbs/1-rm14hb5ambyc7xjmen2bp3qrsqt8jjlo5ie57ht7tc.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/TFA-logo-e1746875275505.png": {
+   "f": "wp-content/uploads/2025/05/TFA-logo-e1746875275505.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/11/msme-removebg-preview-removebg-preview.jpg": {
+   "f": "wp-content/uploads/2023/11/msme-removebg-preview-removebg-preview.jpg",
+   "t": "image/jpeg"
+  },
+  "/_external/fonts.googleapis.com/css?family=Poppins&display=swap&ver=1776234097": {
+   "f": "_external/fonts.googleapis.com/css__q8adeebac.css",
+   "t": "text/css; charset=utf-8"
+  },
+  "/wp-content/uploads/2025/05/cropped-fvicon-icon-scaled-1-32x32.png": {
+   "f": "wp-content/uploads/2025/05/cropped-fvicon-icon-scaled-1-32x32.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/cropped-fvicon-icon-scaled-1-192x192.png": {
+   "f": "wp-content/uploads/2025/05/cropped-fvicon-icon-scaled-1-192x192.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2025/05/cropped-fvicon-icon-scaled-1-180x180.png": {
+   "f": "wp-content/uploads/2025/05/cropped-fvicon-icon-scaled-1-180x180.png",
+   "t": "image/png"
+  },
+  "/wp-content/uploads/2023/06/faq-7-1-1-e1748425068692-300x267.webp": {
+   "f": "wp-content/uploads/2023/06/faq-7-1-1-e1748425068692-300x267.webp",
+   "t": "image/webp"
+  },
+  "/wp-content/uploads/2023/06/faq-7-1-1-e1748425068692-768x683.webp": {
+   "f": "wp-content/uploads/2023/06/faq-7-1-1-e1748425068692-768x683.webp",
+   "t": "image/webp"
+  },
+  "/wp-content/uploads/2025/06/Fortune-1-300x169.jpg": {
+   "f": "wp-content/uploads/2025/06/Fortune-1-300x169.jpg",
+   "t": "image/jpeg"
+  },
+  "/wp-content/uploads/2025/06/Fortune-1-1024x576.jpg": {
+   "f": "wp-content/uploads/2025/06/Fortune-1-1024x576.jpg",
+   "t": "image/jpeg"
+  },
+  "/wp-content/uploads/2025/06/Fortune-1-768x432.jpg": {
+   "f": "wp-content/uploads/2025/06/Fortune-1-768x432.jpg",
+   "t": "image/jpeg"
+  },
+  "/wp-content/uploads/2023/05/about-01-1-1-264x300.webp": {
+   "f": "wp-content/uploads/2023/05/about-01-1-1-264x300.webp",
+   "t": "image/webp"
+  },
+  "/wp-content/uploads/2023/06/cta-girl-bg-1-1-158x300.webp": {
+   "f": "wp-content/uploads/2023/06/cta-girl-bg-1-1-158x300.webp",
+   "t": "image/webp"
+  },
+  "/wp-content/uploads/2023/11/msme-removebg-preview-removebg-preview-300x165.jpg": {
+   "f": "wp-content/uploads/2023/11/msme-removebg-preview-removebg-preview-300x165.jpg",
+   "t": "image/jpeg"
+  },
+  "/wp-includes/js/jquery/jquery.min.js?ver=3.7.1": {
+   "f": "wp-includes/js/jquery/jquery.min__q44943db5.js",
+   "t": "text/javascript"
+  },
+  "/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1": {
+   "f": "wp-includes/js/jquery/jquery-migrate.min__q7f702d60.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ayecode-connect/vendor/ayecode/wp-ayecode-ui/assets-v5/js/bootstrap.bundle.min.js?ver=0.2.47": {
+   "f": "wp-content/plugins/ayecode-connect/vendor/ayecode/wp-ayecode-ui/assets-v5/js/bootstrap.bundle.min__qc32d1725.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/widget-google-reviews/assets/js/public-main.js?ver=6.9.4.4": {
+   "f": "wp-content/plugins/widget-google-reviews/assets/js/public-main__q6a2fa0e9.js",
+   "t": "text/javascript"
+  },
+  "/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1": {
+   "f": "wp-includes/js/dist/hooks.min__q1ee573e1.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/js/um-gdpr.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/js/um-gdpr.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/learnpress/assets/js/dist/loadAJAX.min.js?ver=4.3.4": {
+   "f": "wp-content/plugins/learnpress/assets/js/dist/loadAJAX.min__q7941cbcb.js",
+   "t": "text/javascript"
+  },
+  "/_external/code.jquery.com/jquery-3.6.0.min.js": {
+   "f": "_external/code.jquery.com/jquery-3.6.0.min.js",
+   "t": "application/javascript; charset=utf-8"
+  },
+  "/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3": {
+   "f": "wp-includes/js/jquery/ui/core.min__q6e28c5f2.js",
+   "t": "text/javascript"
+  },
+  "/wp-includes/js/underscore.min.js?ver=1.13.7": {
+   "f": "wp-includes/js/underscore.min__q6a28bfa6.js",
+   "t": "text/javascript"
+  },
+  "/wp-includes/js/wp-util.min.js?ver=6.9.12": {
+   "f": "wp-includes/js/wp-util.min__qb697ccfa.js",
+   "t": "text/javascript"
+  },
+  "/wp-includes/js/backbone.min.js?ver=1.6.0": {
+   "f": "wp-includes/js/backbone.min__q1d3a9fa3.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/wp-events-manager/inc/libraries//countdown/js/jquery.plugin.min.js?ver=6.9.12": {
+   "f": "wp-content/plugins/wp-events-manager/inc/libraries/countdown/js/jquery.plugin.min__qb697ccfa.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/wp-events-manager/inc/libraries//countdown/js/jquery.countdown.min.js?ver=6.9.12": {
+   "f": "wp-content/plugins/wp-events-manager/inc/libraries/countdown/js/jquery.countdown.min__qb697ccfa.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/wp-events-manager/inc/libraries//owl-carousel/js/owl.carousel.min.js?ver=6.9.12": {
+   "f": "wp-content/plugins/wp-events-manager/inc/libraries/owl-carousel/js/owl.carousel.min__qb697ccfa.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/wp-events-manager/inc/libraries//magnific-popup/js/jquery.magnific-popup.min.js?ver=2.1.8": {
+   "f": "wp-content/plugins/wp-events-manager/inc/libraries/magnific-popup/js/jquery.magnific-popup.min__q57c6fd2b.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/wp-events-manager/assets//js/frontend/events.min.js?ver=6.9.12": {
+   "f": "wp-content/plugins/wp-events-manager/assets/js/frontend/events.min__qb697ccfa.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/wp-google-places-review-slider/public/js/wprev-public-com-min.js?ver=17.7": {
+   "f": "wp-content/plugins/wp-google-places-review-slider/public/js/wprev-public-com-min__qa01f639d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/custom-facebook-feed/assets/js/cff-scripts.js?ver=4.7.6": {
+   "f": "wp-content/plugins/custom-facebook-feed/assets/js/cff-scripts__qaea0ca1d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/sal.min.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/sal.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/tipped.min.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/tipped.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/edublink-core/assets/js/edublink-essential.js?ver=1.0.20": {
+   "f": "wp-content/plugins/edublink-core/assets/js/edublink-essential__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/royal-elementor-addons/assets/js/lib/particles/particles.js?ver=3.0.6": {
+   "f": "wp-content/plugins/royal-elementor-addons/assets/js/lib/particles/particles__qd3602599.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/royal-elementor-addons/assets/js/lib/jarallax/jarallax.min.js?ver=1.12.7": {
+   "f": "wp-content/plugins/royal-elementor-addons/assets/js/lib/jarallax/jarallax.min__q0d4c6a7d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/royal-elementor-addons/assets/js/lib/parallax/parallax.min.js?ver=1.0": {
+   "f": "wp-content/plugins/royal-elementor-addons/assets/js/lib/parallax/parallax.min__q0260a9c3.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/metisMenu.min.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/metisMenu.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/swiper-bundle.min.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/swiper-bundle.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/edublink-mouse-move-animation.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/edublink-mouse-move-animation__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/edublink-core/assets/js/imagesloaded.pkgd.min.js?ver=1.0.20": {
+   "f": "wp-content/plugins/edublink-core/assets/js/imagesloaded.pkgd.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/isotope.min.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/isotope.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/navigation.js?ver=20151215": {
+   "f": "wp-content/themes/edublink/assets/js/navigation__q7ad9a2f3.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/skip-link-focus-fix.js?ver=20151215": {
+   "f": "wp-content/themes/edublink/assets/js/skip-link-focus-fix__q7ad9a2f3.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/nice-select.min.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/nice-select.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/back-to-top.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/back-to-top__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/init.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/init__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/chaty/js/cht-front-script.min.js?ver=3.5.21747750943": {
+   "f": "wp-content/plugins/chaty/js/cht-front-script.min__q7a772bb1.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.0.1": {
+   "f": "wp-content/plugins/elementor/assets/js/webpack.runtime.min__q2165ae79.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.0.1": {
+   "f": "wp-content/plugins/elementor/assets/js/frontend-modules.min__q2165ae79.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.0.1": {
+   "f": "wp-content/plugins/elementor/assets/js/frontend.min__q2165ae79.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/tilt.jquery.min.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/tilt.jquery.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/edublink-core/assets/js/edublink-animation.min.js?ver=1.0.20": {
+   "f": "wp-content/plugins/edublink-core/assets/js/edublink-animation.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/edublink-core/assets/js/vivus.min.js?ver=1.0.0": {
+   "f": "wp-content/plugins/edublink-core/assets/js/vivus.min__q9c7abd65.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/themes/edublink/assets/js/jquery.fancybox.min.js?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/js/jquery.fancybox.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/edublink-core/assets/js/odometer.min.js?ver=1.0.20": {
+   "f": "wp-content/plugins/edublink-core/assets/js/odometer.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/edublink-core/assets/js/isInViewport.jquery.min.js?ver=1.0.20": {
+   "f": "wp-content/plugins/edublink-core/assets/js/isInViewport.jquery.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/edublink-core/assets/js/jquery.waypoints.min.js?ver=1.0.20": {
+   "f": "wp-content/plugins/edublink-core/assets/js/jquery.waypoints.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375": {
+   "f": "wp-includes/js/dist/i18n.min__q039e9d87.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/tipsy/tipsy.min.js?ver=1.0.0a": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/tipsy/tipsy.min__q59378d4c.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/um-confirm/um-confirm.min.js?ver=1.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/um-confirm/um-confirm.min__q0260a9c3.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/um-notice/um-notice.min.js?ver=1.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/um-notice/um-notice.min__q0260a9c3.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.min.js?ver=3.6.2": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.min__q28716763.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.date.min.js?ver=3.6.2": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.date.min__q28716763.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.time.min.js?ver=3.6.2": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/pickadate/picker.time.min__q28716763.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/js/common.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/js/common.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/cropper/cropper.min.js?ver=1.6.1": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/cropper/cropper.min__q1c3a9e10.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/js/common-frontend.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/js/common-frontend.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/js/um-modal.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/js/um-modal.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/jquery-form/jquery-form.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/jquery-form/jquery-form.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/fileupload/fileupload.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/fileupload/fileupload__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/js/um-functions.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/js/um-functions.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/js/um-responsive.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/js/um-responsive.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/js/um-conditional.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/js/um-conditional.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ayecode-connect/vendor/ayecode/wp-ayecode-ui/assets/js/select2.min.js?ver=4.0.11": {
+   "f": "wp-content/plugins/ayecode-connect/vendor/ayecode/wp-ayecode-ui/assets/js/select2.min__qdb115b58.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/select2/i18n/en.js?ver=4.0.13": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/select2/i18n/en__qdd115e7e.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/raty/um-raty.min.js?ver=2.6.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/raty/um-raty.min__qe78c0f2e.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/js/um-scripts.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/js/um-scripts.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/js/um-profile.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/js/um-profile.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/ultimate-member/assets/js/um-account.min.js?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/js/um-account.min__q92f6309f.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/pro-elements/assets/js/webpack-pro.runtime.min.js?ver=3.35.0": {
+   "f": "wp-content/plugins/pro-elements/assets/js/webpack-pro.runtime.min__qbded59b9.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/pro-elements/assets/js/frontend.min.js?ver=3.35.0": {
+   "f": "wp-content/plugins/pro-elements/assets/js/frontend.min__qbded59b9.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/pro-elements/assets/js/elements-handlers.min.js?ver=3.35.0": {
+   "f": "wp-content/plugins/pro-elements/assets/js/elements-handlers.min__qbded59b9.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/royal-elementor-addons/assets/js/lib/dompurify/dompurify.min.js?ver=3.0.6": {
+   "f": "wp-content/plugins/royal-elementor-addons/assets/js/lib/dompurify/dompurify.min__qd3602599.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/royal-elementor-addons/assets/js/frontend.min.js?ver=1.7.1056": {
+   "f": "wp-content/plugins/royal-elementor-addons/assets/js/frontend.min__qbaaf481a.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/royal-elementor-addons/assets/js/modal-popups.min.js?ver=1.7.1056": {
+   "f": "wp-content/plugins/royal-elementor-addons/assets/js/modal-popups.min__qbaaf481a.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/edublink-core/assets/js/edublink-core-animation.min.js?ver=1.0.20": {
+   "f": "wp-content/plugins/edublink-core/assets/js/edublink-core-animation.min__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/edublink-core/assets/js/edublink-core-init.js?ver=1.0.20": {
+   "f": "wp-content/plugins/edublink-core/assets/js/edublink-core-init__q3e32e59d.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/reviews-feed/assets/css/sbr-styles.min.css?ver=2.5.0": {
+   "f": "wp-content/plugins/reviews-feed/assets/css/sbr-styles.min__qa379b5df.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/instagram-feed/css/sbi-styles.min.css?ver=6.10.1": {
+   "f": "wp-content/plugins/instagram-feed/css/sbi-styles.min__q4cf26dc2.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/feeds-for-youtube/public/build/css/sb-youtube-common.css?ver=2.6.4": {
+   "f": "wp-content/plugins/feeds-for-youtube/public/build/css/sb-youtube-common__qeb8c157a.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/feeds-for-youtube/public/build/css/sb-youtube-free.css?ver=2.6.4": {
+   "f": "wp-content/plugins/feeds-for-youtube/public/build/css/sb-youtube-free__qeb8c157a.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/all-in-one-seo-pack/dist/Lite/assets/css/table-of-contents/global.e90f6d47.css?ver=4.9.5.1": {
+   "f": "wp-content/plugins/all-in-one-seo-pack/dist/Lite/assets/css/table-of-contents/global.e90f6d47__q7199c6cb.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/custom-twitter-feeds/css/ctf-styles.min.css?ver=2.5.4": {
+   "f": "wp-content/plugins/custom-twitter-feeds/css/ctf-styles.min__q9f79af93.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/wp-events-manager/inc/libraries//countdown/css/jquery.countdown.css?ver=2.1.8": {
+   "f": "wp-content/plugins/wp-events-manager/inc/libraries/countdown/css/jquery.countdown__q57c6fd2b.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/wp-events-manager/inc/libraries//owl-carousel/css/owl.carousel.css?ver=2.1.8": {
+   "f": "wp-content/plugins/wp-events-manager/inc/libraries/owl-carousel/css/owl.carousel__q57c6fd2b.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/wp-events-manager/inc/libraries//magnific-popup/css/magnific-popup.css?ver=2.1.8": {
+   "f": "wp-content/plugins/wp-events-manager/inc/libraries/magnific-popup/css/magnific-popup__q57c6fd2b.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/wp-events-manager/assets//css/frontend/events.css?ver=2.1.8": {
+   "f": "wp-content/plugins/wp-events-manager/assets/css/frontend/events__q57c6fd2b.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/wp-google-places-review-slider/public/css/wprev-public_combine.css?ver=17.7": {
+   "f": "wp-content/plugins/wp-google-places-review-slider/public/css/wprev-public_combine__qa01f639d.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/custom-facebook-feed/assets/css/cff-style.min.css?ver=4.7.6": {
+   "f": "wp-content/plugins/custom-facebook-feed/assets/css/cff-style.min__qaea0ca1d.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/custom-facebook-feed/assets/css/font-awesome.min.css?ver=4.7.0": {
+   "f": "wp-content/plugins/custom-facebook-feed/assets/css/font-awesome.min__qa8a0c0ab.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/if-menu/assets/if-menu-site.css?ver=6.9.12": {
+   "f": "wp-content/plugins/if-menu/assets/if-menu-site__qb697ccfa.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/style.css?ver=6.9.12": {
+   "f": "wp-content/themes/edublink/style__qb697ccfa.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/remixicon.css?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/css/remixicon__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/edublink-custom-icons.css?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/css/edublink-custom-icons__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/swiper-bundle.min.css?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/css/swiper-bundle.min__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/metisMenu.min.css?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/css/metisMenu.min__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/tipped.min.css?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/css/tipped.min__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/nice-select.css?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/css/nice-select__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/main.css?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/css/main__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/dark.css?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/css/dark__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/_external/fonts.googleapis.com/css?family=Poppins%3A300%2C400%2C500%2C600%2C700%2C800%7CSpartan%3A300%2C400%2C500%2C600%2C700%2C800&subset=latin%2Clatin-ext&ver=1.0.20": {
+   "f": "_external/fonts.googleapis.com/css__qdda61264.css",
+   "t": "text/css; charset=utf-8"
+  },
+  "/wp-content/plugins/learnpress/assets/css/learnpress.min.css?ver=4.3.4": {
+   "f": "wp-content/plugins/learnpress/assets/css/learnpress.min__q7941cbcb.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/learnpress.css?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/css/learnpress__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/chaty/css/chaty-front.min.css?ver=3.5.21747750943": {
+   "f": "wp-content/plugins/chaty/css/chaty-front.min__q7a772bb1.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ayecode-connect/vendor/ayecode/wp-ayecode-ui/assets-v5/css/ayecode-ui-compatibility.css?ver=0.2.47": {
+   "f": "wp-content/plugins/ayecode-connect/vendor/ayecode/wp-ayecode-ui/assets-v5/css/ayecode-ui-compatibility__qc32d1725.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.0.1": {
+   "f": "wp-content/plugins/elementor/assets/css/frontend.min__q2165ae79.css",
+   "t": "text/css"
+  },
+  "/wp-content/uploads/elementor/css/post-6.css?ver=1795729021": {
+   "f": "wp-content/uploads/elementor/css/post-6__q3d278e09.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min.css?ver=4.0.1": {
+   "f": "wp-content/plugins/elementor/assets/lib/animations/styles/fadeIn.min__q2165ae79.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.0.1": {
+   "f": "wp-content/plugins/elementor/assets/css/widget-image.min__q2165ae79.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.0.1": {
+   "f": "wp-content/plugins/elementor/assets/css/widget-heading.min__q2165ae79.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/elementor/assets/lib/animations/styles/rotateIn.min.css?ver=4.0.1": {
+   "f": "wp-content/plugins/elementor/assets/lib/animations/styles/rotateIn.min__q2165ae79.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/jquery.fancybox.min.css?ver=1.0.20": {
+   "f": "wp-content/themes/edublink/assets/css/jquery.fancybox.min__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/edublink-core/assets/css/odometer.min.css?ver=1.0.20": {
+   "f": "wp-content/plugins/edublink-core/assets/css/odometer.min__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/uploads/elementor/css/post-13480.css?ver=1795729021": {
+   "f": "wp-content/uploads/elementor/css/post-13480__q3d278e09.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/video-conferencing-with-zoom-api/assets/public/css/style.min.css?ver=4.6.6": {
+   "f": "wp-content/plugins/video-conferencing-with-zoom-api/assets/public/css/style.min__qc062f2de.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/css/um-modal.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/css/um-modal.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/jquery-ui/jquery-ui.min.css?ver=1.13.2": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/jquery-ui/jquery-ui.min__q6f28c785.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/tipsy/tipsy.min.css?ver=1.0.0a": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/tipsy/tipsy.min__q59378d4c.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/raty/um-raty.min.css?ver=2.6.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/raty/um-raty.min__qe78c0f2e.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/select2/select2.min.css?ver=4.0.13": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/select2/select2.min__qdd115e7e.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/css/um-fileupload.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/css/um-fileupload.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/um-confirm/um-confirm.min.css?ver=1.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/um-confirm/um-confirm.min__q0260a9c3.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/um-notice/um-notice.min.css?ver=1.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/um-notice/um-notice.min__q0260a9c3.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/pickadate/default.min.css?ver=3.6.2": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/pickadate/default.min__q28716763.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/pickadate/default.date.min.css?ver=3.6.2": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/pickadate/default.date.min__q28716763.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/pickadate/default.time.min.css?ver=3.6.2": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/pickadate/default.time.min__q28716763.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/fonticons-ii.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/fonticons-ii.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/fonticons-fa.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/fonticons-fa.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/css/um-fontawesome.min.css?ver=6.5.2": {
+   "f": "wp-content/plugins/ultimate-member/assets/css/um-fontawesome.min__qafd14fc1.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/css/common.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/css/common.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/css/um-responsive.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/css/um-responsive.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/css/um-styles.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/css/um-styles.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/cropper/cropper.min.css?ver=1.6.1": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/cropper/cropper.min__q1c3a9e10.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/css/um-profile.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/css/um-profile.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/css/um-account.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/css/um-account.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/css/um-misc.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/css/um-misc.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/ultimate-member/assets/css/um-old-default.min.css?ver=2.11.3": {
+   "f": "wp-content/plugins/ultimate-member/assets/css/um-old-default.min__q92f6309f.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/royal-elementor-addons/assets/css/lib/animations/text-animations.min.css?ver=1.7.1056": {
+   "f": "wp-content/plugins/royal-elementor-addons/assets/css/lib/animations/text-animations.min__qbaaf481a.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/royal-elementor-addons/assets/css/frontend.min.css?ver=1.7.1056": {
+   "f": "wp-content/plugins/royal-elementor-addons/assets/css/frontend.min__qbaaf481a.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=1.7.1056": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min__qbaaf481a.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/learnpress/assets/css/widgets.min.css?ver=4.3.4": {
+   "f": "wp-content/plugins/learnpress/assets/css/widgets.min__q7941cbcb.css",
+   "t": "text/css"
+  },
+  "/_external/use.fontawesome.com/releases/v6.7.2/css/all.css?wpfas=true": {
+   "f": "_external/use.fontawesome.com/releases/v6.7.2/css/all__q74e125b8.css",
+   "t": "text/css"
+  },
+  "/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1746873422": {
+   "f": "wp-content/uploads/elementor/google-fonts/css/roboto__q237bdd4e.css",
+   "t": "text/css"
+  },
+  "/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1746873425": {
+   "f": "wp-content/uploads/elementor/google-fonts/css/robotoslab__q267be207.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/edublink-custom-icons.css?ver=1.0.0": {
+   "f": "wp-content/themes/edublink/assets/css/edublink-custom-icons__q9c7abd65.css",
+   "t": "text/css"
+  },
+  "/wp-content/themes/edublink/assets/css/remixicon.css?ver=1.0.0": {
+   "f": "wp-content/themes/edublink/assets/css/remixicon__q9c7abd65.css",
+   "t": "text/css"
+  },
+  "/wp-content/uploads/elementor/css/post-14742.css?ver=1795729021": {
+   "f": "wp-content/uploads/elementor/css/post-14742__q3d278e09.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.0.1": {
+   "f": "wp-content/plugins/elementor/assets/css/widget-social-icons.min__q2165ae79.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=4.0.1": {
+   "f": "wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min__q2165ae79.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/edublink-core/assets/css/edublink-core-main.css?ver=1.0.20": {
+   "f": "wp-content/plugins/edublink-core/assets/css/edublink-core-main__q3e32e59d.css",
+   "t": "text/css"
+  },
+  "/wp-content/plugins/elementor/assets/js/section-frontend-handlers.d85ab872da118940910d.bundle.min.js": {
+   "f": "wp-content/plugins/elementor/assets/js/section-frontend-handlers.d85ab872da118940910d.bundle.min.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/elementor/assets/js/shared-frontend-handlers.03caa53373b56d3bab67.bundle.min.js": {
+   "f": "wp-content/plugins/elementor/assets/js/shared-frontend-handlers.03caa53373b56d3bab67.bundle.min.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/elementor/assets/js/text-editor.45609661e409413f1cef.bundle.min.js": {
+   "f": "wp-content/plugins/elementor/assets/js/text-editor.45609661e409413f1cef.bundle.min.js",
+   "t": "text/javascript"
+  },
+  "/wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont.eot?v=4.7.0": {
+   "f": "wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont__q5188f160.eot",
+   "t": "application/vnd.ms-fontobject"
+  },
+  "/wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont.eot": {
+   "f": "wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont.eot",
+   "t": "application/vnd.ms-fontobject"
+  },
+  "/wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont.svg?v=4.7.0": {
+   "f": "wp-content/plugins/custom-facebook-feed/assets/fonts/fontawesome-webfont__q5188f160.svg",
+   "t": "image/svg+xml"
+  },
+  "/wp-content/themes/edublink/assets/fonts/remixicon.eot?t=1590207869815": {
+   "f": "wp-content/themes/edublink/assets/fonts/remixicon__qffaf0760.eot",
+   "t": "application/vnd.ms-fontobject"
+  },
+  "/wp-content/themes/edublink/assets/fonts/icomoon.eot?wkki4d": {
+   "f": "wp-content/themes/edublink/assets/fonts/icomoon__qf2549a40.eot",
+   "t": "application/vnd.ms-fontobject"
+  },
+  "/wp-content/themes/edublink/assets/fonts/icomoon.svg?wkki4d": {
+   "f": "wp-content/themes/edublink/assets/fonts/icomoon__qf2549a40.svg",
+   "t": "image/svg+xml"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/raty/font/raty.eot": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/raty/font/raty.eot",
+   "t": "application/vnd.ms-fontobject"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/raty/font/raty.svg": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/raty/font/raty.svg",
+   "t": "image/svg+xml"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/raty/font/raty.ttf": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/raty/font/raty.ttf",
+   "t": "application/octet-stream"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/ionicons.eot?v=2.0.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/ionicons__q69059cd7.eot",
+   "t": "application/vnd.ms-fontobject"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/ionicons.svg?v=2.0.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/ionicons__q69059cd7.svg",
+   "t": "image/svg+xml"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/fontawesome-webfont.eot?v=4.2.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/fontawesome-webfont__q83758edb.eot",
+   "t": "application/vnd.ms-fontobject"
+  },
+  "/wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/fontawesome-webfont.svg?v=4.2.0": {
+   "f": "wp-content/plugins/ultimate-member/assets/libs/legacy/fonticons/font/fontawesome-webfont__q83758edb.svg",
+   "t": "image/svg+xml"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.eot",
+   "t": "application/vnd.ms-fontobject"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.svg": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-brands-400.svg",
+   "t": "image/svg+xml"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.eot",
+   "t": "application/vnd.ms-fontobject"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.svg": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-regular-400.svg",
+   "t": "image/svg+xml"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.eot",
+   "t": "application/vnd.ms-fontobject"
+  },
+  "/wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg": {
+   "f": "wp-content/plugins/elementor/assets/lib/font-awesome/webfonts/fa-solid-900.svg",
+   "t": "image/svg+xml"
+  }
+ },
+ "notDownloaded": [
+  "https://thefortuneacademy.in/wp-content/plugins/wp-events-manager/assets//css/fonts/icomoon.ttf?c3wvz6",
+  "https://thefortuneacademy.in/wp-content/plugins/wp-events-manager/assets//css/fonts/icomoon.woff?c3wvz6",
+  "https://thefortuneacademy.in/wp-content/plugins/learnpress/images/icons/ico-ai.svg",
+  "https://thefortuneacademy.in/wp-content/plugins/edublink-core/assets/images/animate-text-2-bg-1.png",
+  "https://fonts.googleapis.com/",
+  "https://use.fontawesome.com/",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z11lFd2JQEl8qw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1JlFd2JQEl8qw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1xlFd2JQEk.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJbecnFHGPezSQ.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnecnFHGPezSQ.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecnFHGPc.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z11lFd2JQEl8qw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1JlFd2JQEl8qw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFd2JQEk.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z11lFd2JQEl8qw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1JlFd2JQEl8qw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z11lFd2JQEl8qw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1JlFd2JQEl8qw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFd2JQEk.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z11lFd2JQEl8qw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1JlFd2JQEl8qw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1xlFd2JQEk.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/spartan/v22/l7gfbjR61M69yt8Z2QytlAXJExtwBw.woff2",
+  "https://thefortuneacademy.in/_external/fonts.gstatic.com/s/spartan/v22/l7gfbjR61M69yt8Z2QKtlAXJExs.woff2",
+  "https://thefortuneacademy.in/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-brands-400.woff2",
+  "https://thefortuneacademy.in/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-brands-400.ttf",
+  "https://thefortuneacademy.in/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-regular-400.woff2",
+  "https://thefortuneacademy.in/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-regular-400.ttf",
+  "https://thefortuneacademy.in/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-solid-900.woff2",
+  "https://thefortuneacademy.in/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-solid-900.ttf",
+  "https://thefortuneacademy.in/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-v4compatibility.woff2",
+  "https://thefortuneacademy.in/_external/use.fontawesome.com/releases/v6.7.2/webfonts/fa-v4compatibility.ttf",
+  "https://thefortuneacademy.in/wp-content/plugins/feeds-for-youtube/css/https://thefortuneacademy.in/wp-content/plugins/feeds-for-youtube/public/build/css/sb-youtube-common.css?ver=2.6.4",
+  "https://thefortuneacademy.in/wp-content/plugins/feeds-for-youtube/css/https://thefortuneacademy.in/wp-content/plugins/feeds-for-youtube/public/build/css/sb-youtube-free.css?ver=2.6.4",
+  "https://thefortuneacademy.in/wp-content/plugins/wp-events-manager/assets//css/fonts/icomoon.eot?c3wvz6",
+  "https://thefortuneacademy.in/wp-content/plugins/wp-events-manager/assets//css/fonts/icomoon.svg?c3wvz6"
+ ]
+}

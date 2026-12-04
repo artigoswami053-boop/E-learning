@@ -1,0 +1,225 @@
+/* The Fortune Academy — business features (same Krackerz-style look) */
+[hidden]{display:none !important}
+.stack-card[hidden]{display:none !important}
+
+/* ---------- Course tools: filter chips + search ---------- */
+.course-tools{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:-30px 0 40px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{height:42px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:var(--white);color:var(--ink);
+  font:600 15px/1 "Geist",sans-serif;cursor:pointer;transition:background .25s,color .25s}
+.chip:hover{background:rgba(123,45,142,.08)}
+.chip.on{background:var(--ink);color:#fff}
+.search{display:flex;align-items:center;gap:8px;height:42px;padding:0 14px;border:2px solid var(--ink);border-radius:999px;background:var(--white);min-width:260px}
+.search svg{width:18px;height:18px;color:var(--red-2);flex:none}
+.search input{border:0;outline:0;background:none;font:500 15px "Geist",sans-serif;width:100%;color:var(--ink)}
+.search:focus-within{box-shadow:0 0 0 4px rgba(255,122,26,.25)}
+.no-results{text-align:center;font-size:18px;padding:30px 0}
+.no-results a{color:var(--red-2);font-weight:600}
+
+/* Enroll + details row on each course card */
+.card-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.btn-ghost{height:54px;padding:0 20px;border-radius:8px;border:2px solid rgba(255,255,255,.7);background:transparent;color:#fff;
+  font:700 15px/1 "Geist",sans-serif;letter-spacing:.04em;cursor:pointer;transition:background .25s,color .25s}
+.btn-ghost:hover{background:#fff;color:var(--red-2)}
+.btn-ghost.dark{border-color:var(--ink);color:var(--ink)}
+.btn-ghost.dark:hover{background:var(--ink);color:#fff}
+
+/* Quiz band */
+.quiz-band{display:flex;align-items:center;gap:28px;margin-top:70px;padding:28px 34px;border:2px dashed var(--red-2);border-radius:20px;background:rgba(123,45,142,.05)}
+.quiz-band h3{font-size:clamp(24px,2.4vw,34px);line-height:1.15}
+.quiz-band p{margin-top:6px;color:#4d4257}
+.quiz-band .btn{margin-left:auto;flex:none}
+.quiz-mascot{width:90px;flex:none;animation:wobble 3.4s ease-in-out infinite;transform-origin:50% 90%}
+
+/* ---------- Free demo booking ---------- */
+.demo{padding:130px 0;position:relative}
+.demo-grid{display:grid;grid-template-columns:1fr 480px;gap:60px;align-items:center}
+.demo-copy .h-xl{margin:16px 0 26px;line-height:1.15}
+.perks{display:grid;gap:12px;margin-bottom:34px}
+.perks li{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:500}
+.perks svg{width:28px;height:28px;flex:none;padding:5px;border-radius:50%;background:var(--grad);color:#fff}
+.cert{position:relative;max-width:440px;padding:26px 28px 24px;border-radius:14px;background:#fff;text-align:center;
+  border:2px solid var(--ink);box-shadow:0 0 0 8px #fff,0 0 0 10px var(--red-2),0 22px 40px rgba(62,19,80,.18);transform:rotate(-2deg)}
+.cert img{height:48px;margin:0 auto 8px}
+.cert small{display:block;font-weight:700;letter-spacing:.2em;font-size:12px;color:var(--red-2)}
+.cert b{display:block;font-size:30px;margin:10px 0 4px}
+.cert i{display:block;font-size:14px;color:#6b6076}
+.cert em{display:block;font-style:normal;font-size:30px;color:var(--red-2);margin-top:4px}
+.cert .seal{position:absolute;right:-18px;bottom:-18px;width:64px;height:64px;display:grid;place-items:center;background:var(--grad);color:#fff;
+  -webkit-mask:var(--flower) center/100% 100%;mask:var(--flower) center/100% 100%;animation:spin 14s linear infinite}
+.cert .seal svg{width:28px;height:28px}
+.cert-sample{position:absolute;left:14px;top:12px;font-size:11px;font-weight:700;letter-spacing:.14em;padding:3px 8px;border-radius:6px;background:var(--ink);color:#fff}
+
+.demo-form{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:34px 30px 26px;box-shadow:0 0 0 6px #fff,0 26px 50px rgba(62,19,80,.18)}
+.demo-form h3{font-size:34px}
+.demo-form .sub{color:#5b506a;margin:6px 0 20px;font-size:16px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;border-radius:12px;background:#f1ecf5;margin-bottom:18px}
+.seg label{cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;text-align:center;padding:10px;border-radius:8px;font-weight:600;transition:background .25s,color .25s}
+.seg input:checked+span{background:var(--red-2);color:#fff}
+.seg input:focus-visible+span{outline:3px solid #ff7a1a}
+.fld{display:block;margin-bottom:14px}
+.fld span{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.fld input,.fld select{width:100%;height:50px;padding:0 14px;border:1.5px solid #cfc6d8;border-radius:10px;background:#fff;font:500 16px "Geist",sans-serif;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;appearance:none}
+.fld select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);
+  background-position:calc(100% - 20px) 22px,calc(100% - 14px) 22px;background-size:6px 6px;background-repeat:no-repeat}
+.fld input:focus,.fld select:focus{outline:0;border-color:var(--red-2);box-shadow:0 0 0 4px rgba(123,45,142,.15)}
+.fld.bad input,.fld.bad select{border-color:#e5394b;box-shadow:0 0 0 4px rgba(229,57,75,.12)}
+.form-msg{min-height:0;font-size:15px;margin:4px 0 10px}
+.form-msg.err{color:#d12a3c}
+.form-msg.ok{color:#127a3f;font-weight:600;padding:10px 12px;border-radius:10px;background:#e6f6ec}
+.demo-form .btn.wide{height:56px;font-size:17px}
+.fine{font-size:12px;color:#7b708a;text-align:center;margin-top:12px}
+
+/* ---------- FAQ ---------- */
+.faq{padding:120px 0;background:var(--cream)}
+.faq-wrap{display:grid;grid-template-columns:380px 1fr;gap:60px;align-items:start}
+.faq-head{position:sticky;top:120px}
+.faq-head .h-xl{margin:16px 0 14px}
+.faq-head p{color:#5b506a;margin-bottom:24px}
+.btn-wa:not(.btn-cream){background:linear-gradient(90deg,#25d366,#128c4a)}
+.btn-wa .bi::before{background:#fff}
+.btn-wa .bi svg{color:#128c4a;width:16px;height:16px}
+.faq-list details{border:2px solid var(--ink);border-radius:14px;background:#fff;margin-bottom:12px;overflow:hidden;transition:box-shadow .3s}
+.faq-list details[open]{box-shadow:0 14px 30px rgba(62,19,80,.12)}
+.faq-list summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 22px;font-weight:600;font-size:18px;cursor:pointer}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"+";flex:none;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:var(--grad);color:#fff;font-size:22px;line-height:1;transition:transform .35s var(--ease-spring)}
+.faq-list details[open] summary::after{transform:rotate(45deg)}
+.faq-list details p{padding:0 22px 20px;color:#4d4257;font-size:17px;line-height:1.5;animation:faqIn .4s var(--ease-out)}
+.faq-list details p a{color:var(--red-2);font-weight:600;text-decoration:underline}
+@keyframes faqIn{from{opacity:0;transform:translateY(-6px)}}
+
+/* ---------- Map in footer ---------- */
+.map-card{display:grid;grid-template-columns:1fr 1.4fr;gap:0;margin:20px 0 50px;border-radius:20px;overflow:hidden;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.18)}
+.map-info{padding:34px}
+.map-info h4{font-family:"Motel",sans-serif;font-weight:400;font-size:26px;color:var(--lime);margin-bottom:12px}
+.map-info p{display:flex;gap:10px;align-items:flex-start;font-size:17px;line-height:1.45}
+.map-info p svg{width:22px;height:22px;flex:none;color:var(--lime);margin-top:2px}
+.map-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:24px}
+.map-card iframe{width:100%;height:100%;min-height:280px;border:0;filter:saturate(.85)}
+
+/* ---------- Floating: WhatsApp, back to top, mobile bar ---------- */
+.wa-fab{position:fixed;right:22px;bottom:22px;z-index:80;display:flex;align-items:center;gap:10px;height:58px;padding:0 20px 0 16px;border-radius:999px;
+  background:#25d366;color:#fff;font-weight:700;box-shadow:0 10px 26px rgba(18,140,74,.4);transition:transform .3s var(--ease-spring)}
+.wa-fab svg{width:28px;height:28px}
+.wa-fab::before{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid #25d366;animation:waRing 2.2s ease-out infinite}
+@keyframes waRing{from{transform:scale(1);opacity:.8}to{transform:scale(1.35);opacity:0}}
+.to-top{position:fixed;right:28px;bottom:94px;z-index:79;width:46px;height:46px;border-radius:50%;border:2px solid var(--ink);background:#fff;color:var(--ink);
+  display:grid;place-items:center;cursor:pointer;opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
+.to-top svg{width:20px;height:20px}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.mbar{display:none}
+
+/* ---------- Modal ---------- */
+.modal{position:fixed;inset:0;z-index:150;display:grid;place-items:center;padding:20px}
+.modal-bg{position:absolute;inset:0;background:rgba(31,16,41,.6);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transition:opacity .3s}
+.modal-card{position:relative;width:min(960px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--cream);border:2px solid var(--ink);border-radius:22px;
+  box-shadow:0 0 0 6px #fff,0 40px 80px rgba(0,0,0,.35);opacity:0;transform:translateY(30px) scale(.96);transition:opacity .3s,transform .45s var(--ease-spring)}
+.modal.open .modal-bg{opacity:1}
+.modal.open .modal-card{opacity:1;transform:none}
+.modal-x{position:absolute;right:14px;top:14px;z-index:3;width:42px;height:42px;border-radius:50%;border:2px solid var(--ink);background:#fff;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.modal-x svg{width:18px;height:18px}
+body.modal-open{overflow:hidden}
+.cd{display:grid;grid-template-columns:.9fr 1.1fr}
+.cd-media img{width:100%;height:100%;min-height:320px;object-fit:cover}
+.cd-copy{padding:40px 36px 34px}
+.cd-copy .c-num{background:rgba(123,45,142,.1);color:var(--red-2)}
+.cd-copy h3{font-size:clamp(30px,3vw,42px);line-height:1.1;margin:6px 0 16px;color:var(--ink)}
+.cd-copy .meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.cd-copy .meta li{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:999px;border:1.5px solid #cfc6d8;font-size:14px;font-weight:600}
+.cd-copy .meta li svg{width:15px;height:15px}
+.cd-copy .meta li.free{background:var(--grad);border-color:transparent;color:#fff}
+.cd-copy p{color:#4d4257;line-height:1.5}
+.cd-copy h4{margin:20px 0 10px;font-size:15px;letter-spacing:.1em;color:var(--red-2)}
+.learn{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+.learn li{display:flex;gap:8px;align-items:center;font-weight:500}
+.learn svg{width:20px;height:20px;flex:none;color:var(--red-2)}
+.note{margin-top:14px;padding:12px 14px;border-radius:10px;background:rgba(123,45,142,.08);font-weight:500}
+.cd-actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:26px}
+.cd-wa{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:#128c4a}
+.cd-wa svg{width:22px;height:22px}
+
+/* Quiz */
+.quiz{padding:42px 40px 36px}
+.quiz-top{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.quiz .c-num{background:rgba(123,45,142,.1);color:var(--red-2);margin:0}
+.quiz-bar{flex:1;height:8px;border-radius:8px;background:#e9e1ef;overflow:hidden}
+.quiz-bar i{display:block;height:100%;background:var(--grad);transition:width .4s var(--ease-out)}
+.quiz h3{font-size:clamp(28px,3vw,40px);margin-bottom:22px;color:var(--ink)}
+.quiz-opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quiz-opt{text-align:left;padding:18px 20px;border-radius:14px;border:2px solid var(--ink);background:#fff;font:600 17px "Geist",sans-serif;color:var(--ink);cursor:pointer;
+  transition:background .2s,color .2s;animation:optIn .5s var(--ease-out) both}
+.quiz-opt:nth-child(2){animation-delay:.05s}.quiz-opt:nth-child(3){animation-delay:.1s}.quiz-opt:nth-child(4){animation-delay:.15s}.quiz-opt:nth-child(5){animation-delay:.2s}.quiz-opt:nth-child(6){animation-delay:.25s}
+.quiz-opt:hover,.quiz-opt:focus-visible{background:var(--red-2);color:#fff;outline:0}
+@keyframes optIn{from{opacity:0;transform:translateY(14px)}}
+.quiz-back{margin-top:18px;border:0;background:none;font:600 15px "Geist",sans-serif;color:var(--red-2);cursor:pointer}
+.match{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:center;margin-top:14px}
+.match img{width:100%;height:200px;object-fit:cover;border-radius:14px;border:5px solid #fff;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.match h3{margin-bottom:10px}
+.match p{color:#4d4257;line-height:1.5}
+.match small{display:inline-block;margin-top:10px;font-weight:600;color:var(--red-2)}
+.quiz-done .quiz-back{margin:0}
+
+/* Offer popup */
+.offer{position:fixed;left:24px;bottom:24px;z-index:120;width:340px;padding:30px 26px 24px;border-radius:20px;background:var(--maroon);color:#fff;text-align:center;
+  box-shadow:0 0 0 5px #fff,0 30px 60px rgba(0,0,0,.35);opacity:0;transform:translateY(40px) rotate(-3deg);transition:opacity .35s,transform .55s var(--ease-spring)}
+.offer.open{opacity:1;transform:none}
+.offer img{width:110px;margin:-80px auto 6px;animation:wobble 3s ease-in-out infinite;transform-origin:50% 90%}
+.offer h3{font-size:30px;margin-bottom:8px}
+.offer p{font-size:15px;opacity:.9;margin-bottom:18px}
+.offer .modal-x{right:10px;top:10px;width:34px;height:34px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .course-tools{margin:-10px 0 28px}
+  .search{min-width:0;width:100%}
+  .chips{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;height:38px;font-size:14px;padding:0 14px}
+  .card-actions{gap:10px}
+  .btn-ghost{height:46px;font-size:13px;padding:0 14px}
+  .quiz-band{flex-direction:column;text-align:center;padding:26px 20px}
+  .quiz-band .btn{margin:0}
+  .demo{padding:90px 0}
+  .demo-grid{grid-template-columns:1fr;gap:40px}
+  .cert{margin:0 auto}
+  .faq{padding:90px 0}
+  .faq-wrap{grid-template-columns:1fr;gap:30px}
+  .faq-head{position:static;text-align:center}
+  .faq-list summary{font-size:16px;padding:16px 18px}
+  .faq-list details p{font-size:15px}
+  .map-card{grid-template-columns:1fr}
+  .map-info{padding:26px 22px}
+  .map-card iframe{min-height:240px}
+  .cd{grid-template-columns:1fr}
+  .cd-media img{min-height:0;height:220px}
+  .cd-copy{padding:26px 22px}
+  .learn{grid-template-columns:1fr}
+  .quiz{padding:34px 22px 26px}
+  .quiz-opts{grid-template-columns:1fr}
+  .match{grid-template-columns:1fr}
+  .match img{height:170px}
+
+  /* mobile: action bar replaces the floating WhatsApp button */
+  .wa-fab{display:none}
+  .mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:85;display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:6px;padding:6px;border-radius:16px;
+    background:var(--ink);box-shadow:0 14px 30px rgba(0,0,0,.35);transform:translateY(130%);transition:transform .45s var(--ease-spring)}
+  body.past-hero .mbar{transform:none}
+  body.menu-open .mbar,body.modal-open .mbar{transform:translateY(130%)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:6px;height:46px;border-radius:11px;color:#fff;font-weight:700;font-size:14px}
+  .mbar a svg{width:19px;height:19px}
+  .mbar a:nth-child(2){color:#25d366}
+  .mbar a.hot{background:var(--grad)}
+  .to-top{right:16px;bottom:86px}
+  footer{padding-bottom:90px}
+  .offer{left:12px;right:12px;width:auto;bottom:84px}
+}
+@media (prefers-reduced-motion:reduce){
+  .wa-fab::before,.cert .seal,.quiz-mascot,.offer img{animation:none}
+}
+
+/* sections after the pinned testimonials must sit above it */
+.meet ~ section{position:relative;z-index:2}

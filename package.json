@@ -1,0 +1,13 @@
+{
+  "name": "website-clone",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Website cloned with Page Source Copier. Run: npm start",
+  "scripts": {
+    "start": "node server.js",
+    "offline": "node server.js --offline"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0"
+  }
+}
