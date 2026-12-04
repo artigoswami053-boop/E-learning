@@ -635,17 +635,17 @@ html.dark .mbar{background:var(--grad);box-shadow:0 0 0 3px #1a0f20,0 0 0 5px va
 
 /* ---------- Phone hero: one-line badge, calmer layout ---------- */
 @media (max-width:560px){
-  .hero{padding-top:88px}
+  .hero{padding-top:104px}
   .eyebrow{white-space:nowrap;font-size:clamp(10px,3vw,12.5px);gap:6px;padding:5px 10px 5px 4px;letter-spacing:0;max-width:100%}
   .eyebrow .badge{--s:22px;margin:-6px 0 -6px -10px}
-  .hero h1{margin-top:16px;font-size:clamp(32px,9.6vw,40px);line-height:1.05}
+  .hero h1{margin-top:26px;font-size:clamp(32px,9.6vw,40px);line-height:1.05}
   .hero h1 .mascot{height:1.05em;width:auto}
-  .hero-lead{margin-top:14px;font-size:15px;line-height:1.45;max-width:330px}
-  .hero-cta{margin-top:20px;gap:10px;flex-wrap:nowrap}
+  .hero-lead{margin-top:22px;font-size:15px;line-height:1.45;max-width:330px}
+  .hero-cta{margin-top:30px;gap:10px;flex-wrap:nowrap}
   .hero-cta .btn{height:46px;padding:0 7px 0 14px;font-size:clamp(12.5px,3.7vw,14px);gap:8px;white-space:nowrap;flex:0 1 auto;min-width:0}
   .hero-cta .btn .roll span{white-space:nowrap}
   /* 3 neat cards instead of a crowded fan */
-  .fan{margin-top:30px;height:200px;padding-bottom:10px}
+  .fan{margin-top:48px;height:210px;padding-bottom:24px}
   .fan-card{width:116px;height:170px;margin:0 -6px}
   .fan-card:nth-child(1),.fan-card:nth-child(5),.fan-card:nth-child(6){display:none}
   .fan-card:nth-child(2){--r:-6deg!important;--y:10px!important}
