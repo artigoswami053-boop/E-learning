@@ -644,12 +644,13 @@ html.dark .mbar{background:var(--grad);box-shadow:0 0 0 3px #1a0f20,0 0 0 5px va
   .hero-cta{margin-top:30px;gap:10px;flex-wrap:nowrap}
   .hero-cta .btn{height:46px;padding:0 7px 0 14px;font-size:clamp(12.5px,3.7vw,14px);gap:8px;white-space:nowrap;flex:0 1 auto;min-width:0}
   .hero-cta .btn .roll span{white-space:nowrap}
-  /* 3 neat cards instead of a crowded fan */
-  .fan{margin-top:48px;height:210px;padding-bottom:24px}
-  .fan-card{width:116px;height:170px;margin:0 -6px}
-  .fan-card:nth-child(1),.fan-card:nth-child(5),.fan-card:nth-child(6){display:none}
-  .fan-card:nth-child(2){--r:-6deg!important;--y:10px!important}
-  .fan-card:nth-child(3){--r:0deg!important;--y:0px!important;z-index:2}
-  .fan-card:nth-child(4){--r:6deg!important;--y:10px!important}
+  /* all 6 course cards in a swipe row */
+  .fan{display:flex;justify-content:flex-start;gap:12px;height:auto;margin:36px -24px 0;padding:18px 24px 26px;
+    overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding-inline:24px;scrollbar-width:none;overscroll-behavior-x:contain}
+  .fan::-webkit-scrollbar{display:none}
+  .fan-card,.fan-card:nth-child(1),.fan-card:nth-child(5),.fan-card:nth-child(6){display:block}
+  .fan-card{flex:0 0 132px;width:132px;height:184px;margin:0;scroll-snap-align:start;--y:0px!important}
+  .fan-card:nth-child(odd){--r:-3deg!important}
+  .fan-card:nth-child(even){--r:3deg!important}
   .fan-card figcaption{font-size:11px;padding:8px 6px 6px;line-height:1.15}
 }
