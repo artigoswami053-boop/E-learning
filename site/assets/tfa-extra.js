@@ -518,3 +518,10 @@
     build();
   });
 })();
+
+/* ---------- Hide the "Free demo" pill while the demo form is on screen ---------- */
+(() => {
+  const demo = document.getElementById('demo');
+  if (!demo || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(([e]) => document.body.classList.toggle('demo-view', e.isIntersecting), { threshold: 0.15 }).observe(demo);
+})();

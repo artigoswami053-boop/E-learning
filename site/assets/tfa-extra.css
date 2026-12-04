@@ -600,3 +600,35 @@ html.dark .offer-card{box-shadow:0 0 0 3px var(--line),0 40px 80px rgba(0,0,0,.6
   .foot-grid>div:last-child:not(:nth-child(2)){grid-column:1/-1}
   .foot-grid li{margin-bottom:5px;font-size:15px}
 }
+
+/* ---------- Phone: single "Free demo" pill (replaces Call / WhatsApp / Demo bar) ---------- */
+@media (max-width:900px){
+  .mbar{left:12px;right:auto;bottom:14px;display:flex;align-items:center;gap:10px;height:58px;padding:0 8px 0 7px;border-radius:999px;
+    background:var(--grad);color:#fff;grid-template-columns:none;overflow:hidden;
+    box-shadow:0 0 0 3px #fff,0 0 0 5px var(--ink),0 14px 30px rgba(62,19,80,.35);transform:translateY(160%)}
+  .mbar::before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);
+    transform:translateX(-120%);animation:mbShine 3.6s ease-in-out infinite 1.5s;pointer-events:none}
+  .mbar .mb-ic{position:relative;flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--red-2)}
+  .mbar .mb-ic::after{content:"";position:absolute;inset:-4px;border-radius:50%;border:2px solid #fff;animation:mbPing 2s ease-out infinite}
+  .mbar .mb-ic svg{width:22px;height:22px}
+  .mbar .mb-t{display:flex;flex-direction:column;line-height:1.1}
+  .mbar .mb-t b{font-family:"Motel",sans-serif;font-weight:400;font-size:17px;letter-spacing:.02em}
+  .mbar .mb-t small{font-size:12px;font-weight:600;opacity:.9}
+  .mbar .mb-go{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.18)}
+  .mbar .mb-go svg{width:16px;height:16px}
+  .mbar a{display:none}
+  body.past-hero .mbar{transform:none}
+  body.menu-open .mbar,body.modal-open .mbar,body.cmp-on .mbar,body.demo-view .mbar{transform:translateY(160%)}
+  .mbar:active{scale:.96}
+  .chat,body:not(.past-hero) .chat{bottom:12px}
+  body.cmp-on .chat{bottom:150px}
+  .to-top{bottom:86px}
+  body.cmp-on .to-top{bottom:222px}
+  .cmp-tray{bottom:14px}
+  body.cmp-on .chat{bottom:88px}
+  body.cmp-on .to-top{bottom:160px}
+}
+html.dark .mbar{background:var(--grad);box-shadow:0 0 0 3px #1a0f20,0 0 0 5px var(--line),0 14px 30px rgba(0,0,0,.5)}
+@keyframes mbShine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+@keyframes mbPing{0%{transform:scale(.9);opacity:.9}100%{transform:scale(1.35);opacity:0}}
+@media (prefers-reduced-motion:reduce){.mbar::before,.mbar .mb-ic::after{animation:none}}
