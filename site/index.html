@@ -683,12 +683,26 @@
 </div>
 
 <!-- One-time offer popup -->
-<div class="offer" id="offer" role="dialog" aria-labelledby="offerTitle" hidden>
-  <button class="modal-x" data-offer-close aria-label="Close"><svg><use href="#i-x"/></svg></button>
-  <img src="/assets/img/mascot-thumbs.webp" alt="">
-  <h3 class="display" id="offerTitle">TRY A <span class="s">free</span> CLASS!</h3>
-  <p>Not sure yet? Book a free demo class and meet our instructors.</p>
-  <a class="btn wide" href="#demo" data-offer-close><span class="roll"><span>BOOK FREE DEMO</span><span>BOOK FREE DEMO</span></span><span class="bi"><svg><use href="#i-arrow"/></svg></span></a>
+<div class="offer" id="offer" role="dialog" aria-modal="true" aria-labelledby="offerTitle" hidden>
+  <div class="offer-bg" data-offer-close></div>
+  <div class="offer-card">
+    <button class="modal-x" data-offer-close aria-label="Close"><svg><use href="#i-x"/></svg></button>
+    <div class="offer-top">
+      <span class="offer-burst" aria-hidden="true"></span>
+      <img src="/assets/img/mascot-thumbs.webp" alt="">
+      <span class="offer-tag">100% FREE</span>
+    </div>
+    <h3 class="display" id="offerTitle">TRY A <span class="s">free</span> CLASS!</h3>
+    <p>Not sure yet? Book a free demo class and meet our instructors.</p>
+    <ul class="offer-perks">
+      <li><svg><use href="#i-check"/></svg>Online or offline</li>
+      <li><svg><use href="#i-check"/></svg>Top instructors</li>
+      <li><svg><use href="#i-check"/></svg>No payment needed</li>
+    </ul>
+    <a class="btn wide" href="#demo" data-offer-close><span class="roll"><span>BOOK FREE DEMO</span><span>BOOK FREE DEMO</span></span><span class="bi"><svg><use href="#i-arrow"/></svg></span></a>
+    <a class="offer-wa" href="#" data-wa="Hi TFA, I want to book a free demo class."><svg><use href="#i-wa"/></svg>Or ask us on WhatsApp</a>
+    <button class="offer-no" data-offer-close>No thanks, maybe later</button>
+  </div>
 </div>
 
 <script src="/assets/tfa.js"></script>

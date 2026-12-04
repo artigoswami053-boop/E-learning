@@ -458,3 +458,59 @@ html.dark .rm-card>svg{background:color-mix(in srgb,var(--c) 22%,transparent)}
   .rm-step:nth-of-type(6) i::after{font-size:18px;top:-16px;right:-12px}
 }
 @media (prefers-reduced-motion:reduce){ .rm-bus{display:none} }
+
+/* ---------- Chat launcher: just the robot, no background ---------- */
+.chat-fab{width:76px;height:76px;border:0;background:none;box-shadow:none;transition:transform .4s var(--ease-spring),background .3s}
+.chat-fab::before{display:none}
+.chat-fab .bot-face{width:72px;height:72px;filter:drop-shadow(0 10px 14px rgba(62,19,80,.35))}
+.chat-fab:hover .bot-face{transform:scale(1.08) rotate(-6deg)}
+.chat.open .chat-fab{width:60px;height:60px;margin:8px 8px 0 auto;background:var(--grad);border:3px solid #fff;box-shadow:0 14px 30px rgba(123,45,142,.45)}
+.chat .chat-hi{right:84px}
+.chat .chat-box{bottom:86px}
+@media (max-width:900px){
+  .chat-fab{width:66px;height:66px}
+  .chat-fab .bot-face{width:62px;height:62px}
+  .chat .chat-hi{right:72px}
+}
+
+/* ---------- "Try a free class" popup: centred ---------- */
+.offer{position:fixed;inset:0;left:0;right:0;top:0;bottom:0;z-index:160;display:grid;place-items:center;width:auto;padding:20px;background:none;box-shadow:none;border-radius:0;
+  opacity:1;transform:none;transition:none;text-align:center;color:#fff;overflow-y:auto}
+.offer-bg{position:fixed;inset:0;background:rgba(31,16,41,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transition:opacity .35s}
+.offer.open .offer-bg{opacity:1}
+.offer-card{position:relative;width:min(440px,100%);margin-top:80px;padding:112px 32px 24px;border-radius:28px;
+  background:radial-gradient(circle at 15% 85%,rgba(255,138,43,.28),transparent 45%),radial-gradient(circle at 90% 20%,rgba(255,79,94,.25),transparent 45%),linear-gradient(160deg,#6a2582,#2a0e33 75%);
+  box-shadow:0 0 0 6px #fff,0 40px 80px rgba(0,0,0,.45);opacity:0;transform:translateY(50px) scale(.88) rotate(-3deg);transition:opacity .35s,transform .65s var(--ease-spring)}
+.offer.open .offer-card{opacity:1;transform:none}
+.offer-card::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.12) 1.4px,transparent 1.6px);background-size:20px 20px;-webkit-mask:linear-gradient(#000,transparent 70%);mask:linear-gradient(#000,transparent 70%)}
+.offer-card>.modal-x{position:absolute;right:14px;top:14px;z-index:3;width:38px;height:38px}
+.offer-top{position:absolute;left:50%;top:-92px;width:210px;height:200px;transform:translateX(-50%)}
+.offer-burst{position:absolute;left:15px;top:15px;width:180px;height:180px;background:var(--grad);-webkit-mask:var(--flower-big) center/100% 100%;mask:var(--flower-big) center/100% 100%;animation:spin 20s linear infinite;opacity:.95}
+.offer .offer-top img{position:relative;display:block;width:165px;margin:0 auto;animation:wobble 3s ease-in-out infinite;transform-origin:50% 90%;filter:drop-shadow(0 12px 14px rgba(0,0,0,.35))}
+.offer-tag{position:absolute;right:-14px;top:34px;padding:6px 11px;border-radius:9px;background:#fff;color:var(--red-2);font:800 13px/1 "Geist",sans-serif;letter-spacing:.06em;
+  transform:rotate(12deg);box-shadow:0 8px 16px rgba(0,0,0,.25);animation:tagPop 2.4s ease-in-out infinite}
+@keyframes tagPop{50%{transform:rotate(6deg) scale(1.08)}}
+.offer-card h3{position:relative;font-size:clamp(32px,6vw,42px);line-height:1.05;margin-bottom:10px}
+.offer-card>p{position:relative;font-size:16px;opacity:.88;margin:0 auto 18px;max-width:330px}
+.offer-perks{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:22px}
+.offer-perks li{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);font-size:14px;font-weight:600}
+.offer-perks svg{width:15px;height:15px;color:#ffb36b}
+.offer-card .btn.wide{width:100%;height:58px;font-size:17px}
+.offer-wa{position:relative;display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:#5be39a;font-weight:700;font-size:15px}
+.offer-wa svg{width:20px;height:20px}
+.offer-no{position:relative;display:block;margin:10px auto 0;border:0;background:none;color:rgba(255,255,255,.55);font:500 13px "Geist",sans-serif;text-decoration:underline;cursor:pointer}
+.offer-no:hover{color:#fff}
+body.offer-open{overflow:hidden}
+body.offer-open :is(.chat,.wa-side,.mbar,.to-top,.cmp-tray){opacity:0;pointer-events:none}
+html.dark .offer-card{box-shadow:0 0 0 3px var(--line),0 40px 80px rgba(0,0,0,.6)}
+@media (max-width:900px){
+  .offer{left:0;right:0;bottom:0;width:auto;padding:16px}
+  .offer-card{margin-top:70px;padding:96px 20px 20px;border-radius:24px}
+  .offer-top{top:-78px;width:180px;height:170px}
+  .offer-burst{left:15px;top:12px;width:150px;height:150px}
+  .offer .offer-top img{width:138px}
+  .offer-card>p{font-size:15px}
+  .offer-perks li{font-size:13px;padding:6px 10px}
+}
+@media (prefers-reduced-motion:reduce){ .offer-burst,.offer-tag,.offer .offer-top img{animation:none} }

@@ -222,10 +222,12 @@
     const r = $('#demo').getBoundingClientRect();
     if (r.top < innerHeight && r.bottom > 0) return;            // already looking at the form
     seen = true; try { localStorage.setItem('tfa_offer_seen', '1'); } catch (_) {}
-    offer.hidden = false; requestAnimationFrame(() => offer.classList.add('open'));
+    offer.hidden = false; document.body.classList.add('offer-open');
+    requestAnimationFrame(() => { offer.classList.add('open'); $('.offer-card .btn', offer).focus({ preventScroll: true }); });
   };
-  const hideOffer = () => { offer.classList.remove('open'); setTimeout(() => { offer.hidden = true; }, 300); };
-  $$('[data-offer-close]', offer).forEach(b => b.addEventListener('click', hideOffer));
+  const hideOffer = () => { offer.classList.remove('open'); document.body.classList.remove('offer-open'); setTimeout(() => { offer.hidden = true; }, 350); };
+  $$('[data-offer-close], .offer-wa', offer).forEach(b => b.addEventListener('click', hideOffer));
+  addEventListener('keydown', e => { if (e.key === 'Escape' && !offer.hidden) hideOffer(); });
   if (!seen) {
     setTimeout(showOffer, CONFIG.offerDelayMs);
     document.addEventListener('mouseout', e => { if (!e.relatedTarget && e.clientY <= 0 && scrollY > 600) showOffer(); });
